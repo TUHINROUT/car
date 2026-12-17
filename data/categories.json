@@ -1,0 +1,17 @@
+[
+  { "slug": "engines", "name": "Engines", "icon": "⚙️" },
+  { "slug": "gearboxes", "name": "Gearboxes", "icon": "🔧" },
+  { "slug": "body-panels", "name": "Body panels", "icon": "🚪" },
+  { "slug": "lights", "name": "Lights", "icon": "💡" },
+  { "slug": "interior", "name": "Interior", "icon": "💺" },
+  { "slug": "electrical", "name": "Electrical", "icon": "🔌" },
+  { "slug": "cooling", "name": "Cooling & aircon", "icon": "🌡️" },
+  { "slug": "suspension", "name": "Suspension", "icon": "🔩" },
+  { "slug": "brakes", "name": "Brakes", "icon": "🛑" },
+  { "slug": "exhaust", "name": "Exhaust", "icon": "💨" },
+  { "slug": "wheels", "name": "Wheels & tyres", "icon": "🛞" },
+  { "slug": "glass-mirrors", "name": "Glass & mirrors", "icon": "🪞" },
+  { "slug": "fuel-system", "name": "Fuel system", "icon": "⛽" },
+  { "slug": "accessories", "name": "Accessories", "icon": "🧰" },
+  { "slug": "ford-f-series", "name": "Ford F-Series", "icon": "🛻" }
+]
